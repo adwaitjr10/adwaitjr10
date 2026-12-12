@@ -25,6 +25,20 @@
 
 ---
 
+<div align="center">
+
+  ### 💼 Office Contributions
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adwaitjr10/adwaitjr10/office-activity/office-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adwaitjr10/adwaitjr10/office-activity/office-activity-light.svg" />
+    <img src="https://raw.githubusercontent.com/adwaitjr10/adwaitjr10/office-activity/office-activity-light.svg" alt="Office contributions" />
+  </picture>
+
+</div>
+
+---
+
 ### 🛠️ Tech Stack
 
 <div align="center">
