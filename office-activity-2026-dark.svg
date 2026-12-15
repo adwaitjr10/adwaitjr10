@@ -364,6 +364,7 @@
 <rect class="cell l0" x="795.5" y="148.5" width="11" height="11" rx="2"/>
 <rect class="cell l0" x="810.5" y="58.5" width="11" height="11" rx="2"/>
 <rect class="cell l4" x="810.5" y="73.5" width="11" height="11" rx="2"/>
+<rect class="cell l0" x="810.5" y="88.5" width="11" height="11" rx="2"/>
 <text class="muted" x="740" y="182" text-anchor="end">Less</text>
 <rect class="cell l0" x="745.5" y="172.5" width="11" height="11" rx="2"/>
 <rect class="cell l1" x="760.5" y="172.5" width="11" height="11" rx="2"/>
