@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="197" viewBox="0 0 880 197">
 <style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;font-size:12px;fill:#1f2328}.header{font-size:16px}.muted{fill:#59636e}.cell{stroke:rgba(31, 35, 40, 0.05);stroke-width:1}.l0{fill:#eff2f5}.l1{fill:#aceebb}.l2{fill:#4ac26b}.l3{fill:#2da44e}.l4{fill:#116329}</style>
-<text class="header" x="0" y="18">1,963 contributions in the last year</text>
+<text class="header" x="0" y="18">1,976 contributions in the last year</text>
 <rect x="0.5" y="28.5" width="879" height="168" rx="6" fill="none" stroke="#d1d9e0"/>
 <text x="90" y="50">Jan</text>
 <text x="150" y="50">Feb</text>
@@ -364,7 +364,7 @@
 <rect class="cell l4" x="795.5" y="73.5" width="11" height="11" rx="2"/>
 <rect class="cell l0" x="795.5" y="88.5" width="11" height="11" rx="2"/>
 <rect class="cell l4" x="795.5" y="103.5" width="11" height="11" rx="2"/>
-<rect class="cell l4" x="795.5" y="118.5" width="11" height="11" rx="2"/>
+<rect class="cell l3" x="795.5" y="118.5" width="11" height="11" rx="2"/>
 <rect class="cell l4" x="795.5" y="133.5" width="11" height="11" rx="2"/>
 <rect class="cell l1" x="795.5" y="148.5" width="11" height="11" rx="2"/>
 <rect class="cell l1" x="810.5" y="58.5" width="11" height="11" rx="2"/>
@@ -383,7 +383,7 @@
 <rect class="cell l4" x="825.5" y="148.5" width="11" height="11" rx="2"/>
 <rect class="cell l3" x="840.5" y="58.5" width="11" height="11" rx="2"/>
 <rect class="cell l4" x="840.5" y="73.5" width="11" height="11" rx="2"/>
-<rect class="cell l3" x="840.5" y="88.5" width="11" height="11" rx="2"/>
+<rect class="cell l4" x="840.5" y="88.5" width="11" height="11" rx="2"/>
 <text class="muted" x="740" y="182" text-anchor="end">Less</text>
 <rect class="cell l0" x="745.5" y="172.5" width="11" height="11" rx="2"/>
 <rect class="cell l1" x="760.5" y="172.5" width="11" height="11" rx="2"/>
