@@ -37,6 +37,15 @@
   </picture>
 
   <details>
+    <summary><b>2027</b></summary>
+    <br />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adwaitjr10/adwaitjr10/office-activity/office-activity-2027-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adwaitjr10/adwaitjr10/office-activity/office-activity-2027-light.svg" />
+      <img src="https://raw.githubusercontent.com/adwaitjr10/adwaitjr10/office-activity/office-activity-2027-light.svg" alt="Office contributions in 2027" />
+    </picture>
+  </details>
+  <details>
     <summary><b>2026</b></summary>
     <br />
     <picture>
